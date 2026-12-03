@@ -52,8 +52,8 @@ self.addEventListener('push', e => {
     e.waitUntil(
         self.registration.showNotification(data.title, {
             body: data.body,
-            icon: '/icon-192.png',
-            badge: '/icon-192.png',
+            icon: '/pro-WzGPOrgN.png',
+            badge: '/pro-WzGPOrgN.png',
             tag: data.tag || 'uma-task',
             renotify: true,
             data: { url: '/' }

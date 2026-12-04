@@ -1,10 +1,11 @@
-const CACHE_NAME = 'tachyon-v1.7.6';
+const CACHE_NAME = 'tachyon-v1.7.7';
 const PRECACHE = [
     '/',
     '/index.html',
     '/manifest.json',
     '/icon-192.png',
     '/icon-512.png',
+    '/apple-touch-icon.png',
     '/pro-WzGPOrgN.jpeg',
     '/agnes-sprites.png',
     '/agnes-sprites-json.json',

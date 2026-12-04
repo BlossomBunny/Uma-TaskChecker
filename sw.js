@@ -1,10 +1,11 @@
-const CACHE_NAME = 'tachyon-v1.7.5';
+const CACHE_NAME = 'tachyon-v1.7.6';
 const PRECACHE = [
     '/',
     '/index.html',
     '/manifest.json',
     '/icon-192.png',
     '/icon-512.png',
+    '/pro-WzGPOrgN.jpeg',
     '/agnes-sprites.png',
     '/agnes-sprites-json.json',
     '/snack-sprites.png',
@@ -52,8 +53,8 @@ self.addEventListener('push', e => {
     e.waitUntil(
         self.registration.showNotification(data.title, {
             body: data.body,
-            icon: '/pro-WzGPOrgN.png',
-            badge: '/pro-WzGPOrgN.png',
+            icon: '/pro-WzGPOrgN.jpeg',
+            badge: '/pro-WzGPOrgN.jpeg',
             tag: data.tag || 'uma-task',
             renotify: true,
             data: { url: '/' }

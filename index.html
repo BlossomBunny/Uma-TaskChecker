@@ -3,6 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Life With Tachyon</title>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Life With Tachyon">
+    <meta name="theme-color" content="#f8a5c2">
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser-arcade-physics.min.js"></script>
     <style>
         :root { --accent: #f8a5c2; --bg: #fff0f5; --bar-bg: #dfe6e9; --dismiss: #b2bec3; }
@@ -438,10 +444,13 @@
 
 <script>
 // -- Version system ------------------------------------------------------------
-const CURRENT_VERSION = '1.7.6';
+const CURRENT_VERSION = '1.7.7';
 
 const CHANGELOG = [
 
+    { version: '1.7.7', changes: [
+    "🦄 New app icon on your home screen! (remove and re-add the app to see it)",
+] },
     { version: '1.7.6', changes: [
     "🔔 Notifications now actually show the new icon!",
 ] },
